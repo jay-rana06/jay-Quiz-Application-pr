@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz UI</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+
+        <div class="left">
+            <h2>Question's</h2>
+            <div class="q-list" id="questionList"></div>
+        </div>
+
+
+        <div class="center">
+            <h3 id="question"></h3>
+
+            <div class="options" id="options"></div>
+
+            <div class="btns">
+                <button onclick="prevQuestion()">Prev</button>
+                <button onclick="nextQuestion()">Next</button>
+            </div>
+
+        </div>
+
+
+        <div class="right">
+            <h2>Answer's</h2>
+            <div class="answers">
+                <div class="timer">
+                    <div class="container">
+                        <div class="">
+
+                        </div>
+                    </div>
+                </div>
+                <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span>
+                <span>6</span><span>7</span><span>8</span><span>9</span><span>10</span>
+                <button onclick="submitQuiz()" class="b1">Submit</button>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="/js/script.js"></script>
+</body>
+
+</html>

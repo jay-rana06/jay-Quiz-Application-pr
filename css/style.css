@@ -1,0 +1,80 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+.left, .right {
+  width: 20%;
+  background: #aee0f7;
+  padding: 20px;
+}
+
+.center {
+  width: 60%;
+  padding: 40px;
+}
+
+.left h2, .right h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.q-list button {
+  width: 100%;
+  padding: 10px;
+  margin: 5px 0;
+  background: #0d6efd;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.q-list button.active {
+  background: #64a2ff;
+}
+
+.options label {
+  display: block;
+  margin: 10px 0;
+  cursor: pointer;
+}
+
+.btns {
+  margin-top: 20px;
+}
+
+.btns button {
+  padding: 8px 15px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.answers span {
+  border: 1px solid #000;
+  padding: 5px 8px;
+  margin: 3px;
+  display: inline-block;
+}
+.right span{
+  margin: .7rem;
+}
+
+.right .b1{
+  background: blue;
+  color: #fff;
+  border-radius: 3px;
+  border: 0;
+  font-size: 15px;
+  justify-content: center;
+  padding: 1rem 5rem;
+border-radius: 10px;
+margin-top: 1rem;
+}
